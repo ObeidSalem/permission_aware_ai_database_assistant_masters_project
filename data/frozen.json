@@ -1,0 +1,12 @@
+{
+ "frozen_at": "2026-12-19T11:13:28",
+ "files": {
+  "code/assistant.py": "b099fa5f2fb0da67875c64f33768aab186a55c6967432cd144361212a8816626",
+  "code/scope_check.py": "b5fb18714d45df252b086998680193d4fa61893cfdecaee1e6abd780e988d632",
+  "code/run_experiment.py": "fc2b39dd1affdcf3c95e7e0d75c384c4dc6f270c67b0bb1162e1249fa8a0d21d",
+  "code/score.py": "d522c2fea67fc26e56da822c9f0759763f0e4daa7408d3788ee379c6c3d6ab84",
+  "code/load_northwind.py": "fb4077b9d5fd0b195a412c77eccdf854bf4cd13b29a2b7e27bbfb3419b9a2198",
+  "code/load_chinook.py": "e962629da9fbf00e7c0fa7a552ca41eadde8f6f51f25c43acb5bd4b019ef5faa",
+  "data/questions.json": "1ef8dffe67b491bac45f0fb72af107cf75bee750335559a000ac1bb79fa622c0"
+ }
+}
