@@ -2,7 +2,7 @@
 
 **Ask a live database a question in plain language, and know when the answer is not the whole story.**
 
-**Master's project**, Master of Computer Applications (MCA), Amity University Online. Author: Obeid Salem Ahmed Bashwar.
+**Master's project**, Master of Computer Applications (MCA), Amity University. Author: Obeid Salem Ahmed Bashwar.
 
 **Read the full report (PDF):** [Permission aware query routing algorithm for AI assistant access to live databases](report/Project_Report.pdf)
 
